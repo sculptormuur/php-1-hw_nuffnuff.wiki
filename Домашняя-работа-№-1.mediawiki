@@ -1,6 +1,8 @@
-== Домашняя работа № 1 ==
-
-* [https://github.com/sculptormuur/php-1-hw_nuffnuff/tree/master/homework-php1_2019-01-21 homework-php1_2019-01-21]
+# [https://github.com/sculptormuur/php-1-hw_nuffnuff/blob/master/homework-php1_2019-01-21/hw-php1_2019-01-21_03.php hw-php1_2019-01-21_03.php]
+# [https://github.com/sculptormuur/php-1-hw_nuffnuff/blob/master/homework-php1_2019-01-21/hw-php1_2019-01-21_04.php hw-php1_2019-01-21_04.php]
+# [https://github.com/sculptormuur/php-1-hw_nuffnuff/blob/master/homework-php1_2019-01-21/hw-php1_2019-01-21_05.php hw-php1_2019-01-21_05.php]
+# [https://github.com/sculptormuur/php-1-hw_nuffnuff/blob/master/homework-php1_2019-01-21/hw-php1_2019-01-21_06.php hw-php1_2019-01-21_06.php]
+# [https://github.com/sculptormuur/php-1-hw_nuffnuff/blob/master/homework-php1_2019-01-21/hw-php1_2019-01-21_07.php hw-php1_2019-01-21_07.php]
 
 
 == Задание ==
